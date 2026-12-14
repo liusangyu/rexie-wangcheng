@@ -1,0 +1,1 @@
+{"description":"热血王城 - 传奇类浏览器动作RPG，零依赖 Node 联机服务（静态托管 + WebSocket 全服中继）","engines":{"node":">=14"},"license":"MIT","main":"server.js","name":"rexie-wangcheng","scripts":{"start":"node server.js"},"version":"1.0.0"}
